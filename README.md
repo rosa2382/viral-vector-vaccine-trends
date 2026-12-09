@@ -7,7 +7,7 @@ This project counts PubMed articles per year for five vector platforms and visua
 
 ## Key findings
 
-- **Adenovirus** is the most-studied vector throughout the period (about 110-160 articles per year before 2020).
+- **Adenovirus** is the most-studied vector throughout the period (about 105-160 articles per year before 2020).
 - Adenovirus publications jumped from 132 (2020) to 380 (2021) and peaked at 507 in 2022, a pattern consistent with the COVID-19 vaccine era, then declined to 343 in 2023 and 259 in 2024.
 - **AAV, MVA, VSV and lentivirus** stayed comparatively flat, at roughly 10-60 articles per year.
 
@@ -30,6 +30,7 @@ Data were retrieved in December 2026.
 ```
 scripts/count_vectors.py   # queries PubMed, writes results/vector_counts.csv
 scripts/plot_trends.py     # builds results/vector_trends.png
+scripts/test_pubmed.py     # quick connection test for the PubMed API
 notebooks/explore_trends.ipynb   # step-by-step exploration
 results/                   # CSV and figures
 requirements.txt
